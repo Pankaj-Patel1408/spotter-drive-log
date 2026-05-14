@@ -1,0 +1,96 @@
+.log-sheet {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1.5rem;
+}
+
+.log-sheet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.log-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.log-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.log-date {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.log-carrier {
+  font-size: 0.85rem;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.log-totals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.total-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.total-label {
+  font-size: 0.8rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.total-value {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.total-sum .total-label,
+.total-sum .total-value {
+  color: #1d4ed8;
+}
+
+.log-remarks {
+  margin-top: 1rem;
+  font-size: 0.82rem;
+  color: #374151;
+}
+
+.log-remarks strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.85rem;
+}
+
+.log-remarks ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.log-remarks li {
+  color: #6b7280;
+}
